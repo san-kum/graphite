@@ -1,0 +1,55 @@
+# Binaries for the main application and tests
+/build/
+/apps/slam_cli/slam_cli
+/slam_core/test_*
+
+# Object files
+*.o
+.clang-tidy
+.clang-format
+.editorconfig
+.gitattributes
+*.lo
+*.la
+*.so
+*.a
+
+# Libraries
+*.lib
+*.dll
+*.dylib
+
+# Editor-specific files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+*.sublime-*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.cache
+*.exe
+*.out
+*.obj
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+.cmake/
+
+# Valgrind
+valgrind-out/
+
+# Clangd index
+.cache/
+
+# Graph CSV outputs
+graph_before.csv
+graph_after.csv
